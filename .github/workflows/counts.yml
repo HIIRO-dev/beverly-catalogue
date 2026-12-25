@@ -1,0 +1,40 @@
+name: Compteurs de téléchargements
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  counts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Relever les compteurs GitHub Releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh-counts.mjs
+      - name: Commit et push si des compteurs ont changé
+        run: |
+          git config user.name "beverlyhub-bot"
+          git config user.email "beverlyhub-bot@users.noreply.github.com"
+          if git diff --quiet -- catalog.json; then
+            echo "Aucun compteur modifié."
+            exit 0
+          fi
+          git add catalog.json
+          git commit -m "catalogue : compteurs de téléchargements"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase origin main
+          done
+          echo "Push impossible après 3 tentatives." >&2
+          exit 1

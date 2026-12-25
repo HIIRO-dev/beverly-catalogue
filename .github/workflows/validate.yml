@@ -1,0 +1,22 @@
+name: Valider le catalogue
+
+on:
+  push:
+    branches: [main]
+    paths: ['catalog.json', 'scripts/**']
+  pull_request:
+    paths: ['catalog.json', 'scripts/**']
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Valider catalog.json
+        run: node scripts/validate.mjs
