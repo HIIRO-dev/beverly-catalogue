@@ -1420,49 +1420,6 @@
         }
       ],
       "featured": false
-    },
-    {
-      "id": "test-dashboard",
-      "download_count": 0,
-      "last_update": "2026-12-25",
-      "name": "Test Dashboard",
-      "category": "tools",
-      "collection": "reverse",
-      "tagline": "Tagline modifiée lors du test E2E.",
-      "description": "Outil temporaire permettant de valider la création, l'upload GitHub Releases, la modification et la suppression.",
-      "version": "1.0.0",
-      "author": "Theworldhub",
-      "icon": "package",
-      "icon_url": null,
-      "banner_url": null,
-      "screenshots": [],
-      "tags": [
-        "test",
-        "dashboard"
-      ],
-      "requirements": [
-        "Windows 10/11"
-      ],
-      "featured": false,
-      "launch": {
-        "exe": "hello.txt",
-        "args": [],
-        "elevated": false
-      },
-      "changelog": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-25",
-          "notes": [
-            "Version de test initiale"
-          ]
-        }
-      ],
-      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/test-dashboard-1.0.0.zip",
-      "filename": "test-dashboard-1.0.0.zip",
-      "archive": "zip",
-      "size": 142,
-      "sha256": "fbb7099768432506c5b05dec302408a2f961d305ba499f74491298715d7274a8"
     }
   ]
 }
