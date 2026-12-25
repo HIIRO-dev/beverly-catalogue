@@ -1,35 +1,173 @@
 {
   "schema": 1,
   "name": "Beverly Hub Catalog",
-  "updated_at": "2026-12-20T18:00:00Z",
+  "updated_at": "2026-12-25",
   "categories": [
-    { "id": "games", "name": "Jeux", "icon": "gamepad-2", "description": "Cheats, ESP, aimbots et outils par jeu.", "order": 1 },
-    { "id": "spoofers", "name": "Spoofers", "icon": "fingerprint", "description": "Spoofers HWID et outils anti-ban.", "order": 2 },
-    { "id": "scripts", "name": "Scripts", "icon": "file-code-2", "description": "Scripts Lua, macros et automatisations.", "order": 3 },
-    { "id": "apps", "name": "Applications", "icon": "app-window", "description": "Utilitaires et programmes Windows.", "order": 4 },
-    { "id": "tools", "name": "Outils", "icon": "wrench", "description": "Dumpers, injecteurs et outils de reverse.", "order": 5 }
+    {
+      "id": "games",
+      "name": "Jeux",
+      "icon": "gamepad-2",
+      "description": "Cheats, ESP, aimbots et outils par jeu.",
+      "order": 1
+    },
+    {
+      "id": "spoofers",
+      "name": "Spoofers",
+      "icon": "fingerprint",
+      "description": "Spoofers HWID et outils anti-ban.",
+      "order": 2
+    },
+    {
+      "id": "scripts",
+      "name": "Scripts",
+      "icon": "file-code-2",
+      "description": "Scripts Lua, macros et automatisations.",
+      "order": 3
+    },
+    {
+      "id": "apps",
+      "name": "Applications",
+      "icon": "app-window",
+      "description": "Utilitaires et programmes Windows.",
+      "order": 4
+    },
+    {
+      "id": "tools",
+      "name": "Outils",
+      "icon": "wrench",
+      "description": "Dumpers, injecteurs et outils de reverse.",
+      "order": 5
+    }
   ],
   "collections": [
-    { "id": "fortnite", "category": "games", "name": "Fortnite", "icon": "crosshair", "description": "Cheats externes, internes et suite noyau pour Fortnite (EAC).", "order": 1 },
-    { "id": "roblox", "category": "games", "name": "Roblox", "icon": "boxes", "description": "Externals, exécuteurs et dumpers pour Roblox (Hyperion / Byfron).", "order": 2 },
-    { "id": "rogue-company", "category": "games", "name": "Rogue Company", "icon": "target", "description": "Outils pour Rogue Company (Unreal Engine + EAC).", "order": 3 },
-    { "id": "valorant", "category": "games", "name": "Valorant", "icon": "mouse-pointer-click", "description": "Outils pour Valorant (Vanguard).", "order": 4 },
-    { "id": "cs2", "category": "games", "name": "Counter-Strike 2", "icon": "crosshair", "description": "Cheats externes pour CS2 (VAC).", "order": 5 },
-
-    { "id": "spoofer-hwid", "category": "spoofers", "name": "Spoofers HWID", "icon": "fingerprint", "description": "Changement des identifiants matériels : disque, SMBIOS, MAC, MachineGuid.", "order": 1 },
-    { "id": "spoofer-reseau", "category": "spoofers", "name": "Spoofers réseau", "icon": "network", "description": "Adresses MAC et identifiants réseau.", "order": 2 },
-
-    { "id": "demo-scripts", "category": "scripts", "name": "Démo intégrée", "icon": "sparkles", "description": "Scripts de démonstration téléchargeables et lançables immédiatement.", "order": 1 },
-    { "id": "lua-scripts", "category": "scripts", "name": "Scripts Lua", "icon": "file-code-2", "description": "Automatisations et scripts Lua pour exécuteurs.", "order": 2 },
-    { "id": "macros", "category": "scripts", "name": "Macros", "icon": "mouse", "description": "Macros clavier / souris et auto-clickers.", "order": 3 },
-
-    { "id": "demo-apps", "category": "apps", "name": "Démo intégrée", "icon": "sparkles", "description": "Paquets de démonstration pour tester téléchargement, installation et lancement.", "order": 1 },
-    { "id": "optimisation", "category": "apps", "name": "Optimisation", "icon": "gauge", "description": "Booster les performances et nettoyer la machine.", "order": 2 },
-    { "id": "reseau", "category": "apps", "name": "Réseau", "icon": "globe", "description": "Latence, DNS et connexion.", "order": 3 },
-
-    { "id": "dumpers", "category": "tools", "name": "Dumpers", "icon": "file-search", "description": "Extraction d'offsets et de structures.", "order": 1 },
-    { "id": "reverse", "category": "tools", "name": "Reverse & debug", "icon": "bug", "description": "Analyse de binaires et débogage.", "order": 2 },
-    { "id": "injecteurs", "category": "tools", "name": "Injecteurs & mappers", "icon": "syringe", "description": "Injection, mappers manuels et chargement noyau.", "order": 3 }
+    {
+      "id": "fortnite",
+      "category": "games",
+      "name": "Fortnite",
+      "icon": "crosshair",
+      "description": "Cheats externes, internes et suite noyau pour Fortnite (EAC).",
+      "order": 1
+    },
+    {
+      "id": "roblox",
+      "category": "games",
+      "name": "Roblox",
+      "icon": "boxes",
+      "description": "Externals, exécuteurs et dumpers pour Roblox (Hyperion / Byfron).",
+      "order": 2
+    },
+    {
+      "id": "rogue-company",
+      "category": "games",
+      "name": "Rogue Company",
+      "icon": "target",
+      "description": "Outils pour Rogue Company (Unreal Engine + EAC).",
+      "order": 3
+    },
+    {
+      "id": "valorant",
+      "category": "games",
+      "name": "Valorant",
+      "icon": "mouse-pointer-click",
+      "description": "Outils pour Valorant (Vanguard).",
+      "order": 4
+    },
+    {
+      "id": "cs2",
+      "category": "games",
+      "name": "Counter-Strike 2",
+      "icon": "crosshair",
+      "description": "Cheats externes pour CS2 (VAC).",
+      "order": 5
+    },
+    {
+      "id": "spoofer-hwid",
+      "category": "spoofers",
+      "name": "Spoofers HWID",
+      "icon": "fingerprint",
+      "description": "Changement des identifiants matériels : disque, SMBIOS, MAC, MachineGuid.",
+      "order": 1
+    },
+    {
+      "id": "spoofer-reseau",
+      "category": "spoofers",
+      "name": "Spoofers réseau",
+      "icon": "network",
+      "description": "Adresses MAC et identifiants réseau.",
+      "order": 2
+    },
+    {
+      "id": "demo-scripts",
+      "category": "scripts",
+      "name": "Démo intégrée",
+      "icon": "sparkles",
+      "description": "Scripts de démonstration téléchargeables et lançables immédiatement.",
+      "order": 1
+    },
+    {
+      "id": "lua-scripts",
+      "category": "scripts",
+      "name": "Scripts Lua",
+      "icon": "file-code-2",
+      "description": "Automatisations et scripts Lua pour exécuteurs.",
+      "order": 2
+    },
+    {
+      "id": "macros",
+      "category": "scripts",
+      "name": "Macros",
+      "icon": "mouse",
+      "description": "Macros clavier / souris et auto-clickers.",
+      "order": 3
+    },
+    {
+      "id": "demo-apps",
+      "category": "apps",
+      "name": "Démo intégrée",
+      "icon": "sparkles",
+      "description": "Paquets de démonstration pour tester téléchargement, installation et lancement.",
+      "order": 1
+    },
+    {
+      "id": "optimisation",
+      "category": "apps",
+      "name": "Optimisation",
+      "icon": "gauge",
+      "description": "Booster les performances et nettoyer la machine.",
+      "order": 2
+    },
+    {
+      "id": "reseau",
+      "category": "apps",
+      "name": "Réseau",
+      "icon": "globe",
+      "description": "Latence, DNS et connexion.",
+      "order": 3
+    },
+    {
+      "id": "dumpers",
+      "category": "tools",
+      "name": "Dumpers",
+      "icon": "file-search",
+      "description": "Extraction d'offsets et de structures.",
+      "order": 1
+    },
+    {
+      "id": "reverse",
+      "category": "tools",
+      "name": "Reverse & debug",
+      "icon": "bug",
+      "description": "Analyse de binaires et débogage.",
+      "order": 2
+    },
+    {
+      "id": "injecteurs",
+      "category": "tools",
+      "name": "Injecteurs & mappers",
+      "icon": "syringe",
+      "description": "Injection, mappers manuels et chargement noyau.",
+      "order": 3
+    }
   ],
   "items": [
     {
@@ -44,15 +182,46 @@
       "last_update": "2026-12-18",
       "size": 18400000,
       "author": "Beverly Hub",
-      "tags": ["external", "esp", "aimbot", "eac"],
+      "tags": [
+        "external",
+        "esp",
+        "aimbot",
+        "eac"
+      ],
       "download_url": null,
       "filename": "fortnite-external-3.2.0.zip",
       "archive": "zip",
-      "launch": { "exe": "FortniteExternal.exe", "args": ["--config", "config.json"], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "VC++ Redistributable 2015-2022", "Lancer en administrateur"],
+      "launch": {
+        "exe": "FortniteExternal.exe",
+        "args": [
+          "--config",
+          "config.json"
+        ],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "VC++ Redistributable 2015-2022",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "3.2.0", "date": "2026-12-18", "notes": ["Nouveaux offsets pour la maj du 17/12", "ESP des caisses et armes au sol", "Lissage d'aimbot retravaillé"] },
-        { "version": "3.1.2", "date": "2026-12-02", "notes": ["Stabilité accrue de l'overlay", "Correction du FOV en 21:9"] }
+        {
+          "version": "3.2.0",
+          "date": "2026-12-18",
+          "notes": [
+            "Nouveaux offsets pour la maj du 17/12",
+            "ESP des caisses et armes au sol",
+            "Lissage d'aimbot retravaillé"
+          ]
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-12-02",
+          "notes": [
+            "Stabilité accrue de l'overlay",
+            "Correction du FOV en 21:9"
+          ]
+        }
       ],
       "featured": true
     },
@@ -68,14 +237,33 @@
       "last_update": "2026-12-15",
       "size": 6200000,
       "author": "Beverly Hub",
-      "tags": ["internal", "hook", "overlay", "eac"],
+      "tags": [
+        "internal",
+        "hook",
+        "overlay",
+        "eac"
+      ],
       "download_url": null,
       "filename": "fortnite-internal-1.8.2.zip",
       "archive": "zip",
-      "launch": { "exe": "FortniteInternal.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "FortniteInternal.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.8.2", "date": "2026-12-15", "notes": ["Compatibilité build 15/12", "Réduction des traces mémoire"] }
+        {
+          "version": "1.8.2",
+          "date": "2026-12-15",
+          "notes": [
+            "Compatibilité build 15/12",
+            "Réduction des traces mémoire"
+          ]
+        }
       ],
       "featured": false
     },
@@ -91,14 +279,34 @@
       "last_update": "2026-12-10",
       "size": 1130000,
       "author": "Beverly Hub",
-      "tags": ["kernel", "mapper", "driver", "eac"],
+      "tags": [
+        "kernel",
+        "mapper",
+        "driver",
+        "eac"
+      ],
       "download_url": null,
       "filename": "fortnite-kernel-suite-0.9.4.zip",
       "archive": "zip",
-      "launch": { "exe": "loader.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Secure Boot désactivé", "Lancer en administrateur"],
+      "launch": {
+        "exe": "loader.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Secure Boot désactivé",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "0.9.4", "date": "2026-12-10", "notes": ["Nouveau vulnerable driver", "Unlink de la liste des modules renforcé"] }
+        {
+          "version": "0.9.4",
+          "date": "2026-12-10",
+          "notes": [
+            "Nouveau vulnerable driver",
+            "Unlink de la liste des modules renforcé"
+          ]
+        }
       ],
       "featured": false
     },
@@ -114,14 +322,35 @@
       "last_update": "2026-12-14",
       "size": 14800000,
       "author": "Beverly Hub",
-      "tags": ["external", "esp", "aimbot", "hyperion"],
+      "tags": [
+        "external",
+        "esp",
+        "aimbot",
+        "hyperion"
+      ],
       "download_url": null,
       "filename": "roblox-external-2.1.0.zip",
       "archive": "zip",
-      "launch": { "exe": "RobloxExternal.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "VC++ Redistributable 2015-2022", "Lancer en administrateur"],
+      "launch": {
+        "exe": "RobloxExternal.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "VC++ Redistributable 2015-2022",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "2.1.0", "date": "2026-12-14", "notes": ["Offsets Hyperion décembre", "Filtre des NPC", "Overlay transparent"] }
+        {
+          "version": "2.1.0",
+          "date": "2026-12-14",
+          "notes": [
+            "Offsets Hyperion décembre",
+            "Filtre des NPC",
+            "Overlay transparent"
+          ]
+        }
       ],
       "featured": true
     },
@@ -137,14 +366,33 @@
       "last_update": "2026-12-19",
       "size": 22100000,
       "author": "Beverly Hub",
-      "tags": ["executor", "luau", "hyperion", "byfron"],
+      "tags": [
+        "executor",
+        "luau",
+        "hyperion",
+        "byfron"
+      ],
       "download_url": null,
       "filename": "roblox-executor-4.3.1.zip",
       "archive": "zip",
-      "launch": { "exe": "RobloxExecutor.exe", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11 x64", "Roblox installé"],
+      "launch": {
+        "exe": "RobloxExecutor.exe",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Roblox installé"
+      ],
       "changelog": [
-        { "version": "4.3.1", "date": "2026-12-19", "notes": ["Contournement de la dernière protection", "Nouvel éditeur avec onglets"] }
+        {
+          "version": "4.3.1",
+          "date": "2026-12-19",
+          "notes": [
+            "Contournement de la dernière protection",
+            "Nouvel éditeur avec onglets"
+          ]
+        }
       ],
       "featured": false
     },
@@ -160,14 +408,32 @@
       "last_update": "2026-12-16",
       "size": 3400000,
       "author": "Beverly Hub",
-      "tags": ["dumper", "offsets", "hyperion"],
+      "tags": [
+        "dumper",
+        "offsets",
+        "hyperion"
+      ],
       "download_url": null,
       "filename": "roblox-dumper-1.2.0.zip",
       "archive": "zip",
-      "launch": { "exe": "RobloxDumper.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "RobloxDumper.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.2.0", "date": "2026-12-16", "notes": ["Signature de la version 674", "Export JSON simplifié"] }
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16",
+          "notes": [
+            "Signature de la version 674",
+            "Export JSON simplifié"
+          ]
+        }
       ],
       "featured": false
     },
@@ -183,14 +449,34 @@
       "last_update": "2026-12-12",
       "size": 12600000,
       "author": "Beverly Hub",
-      "tags": ["external", "esp", "aimbot", "eac"],
+      "tags": [
+        "external",
+        "esp",
+        "aimbot",
+        "eac"
+      ],
       "download_url": null,
       "filename": "rc-external-1.5.0.zip",
       "archive": "zip",
-      "launch": { "exe": "RCExternal.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "VC++ Redistributable 2015-2022", "Lancer en administrateur"],
+      "launch": {
+        "exe": "RCExternal.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "VC++ Redistributable 2015-2022",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.5.0", "date": "2026-12-12", "notes": ["Nouveaux offsets UE", "No-recoil séparé par arme"] }
+        {
+          "version": "1.5.0",
+          "date": "2026-12-12",
+          "notes": [
+            "Nouveaux offsets UE",
+            "No-recoil séparé par arme"
+          ]
+        }
       ],
       "featured": true
     },
@@ -206,14 +492,31 @@
       "last_update": "2026-11-29",
       "size": 4800000,
       "author": "Beverly Hub",
-      "tags": ["internal", "overlay", "eac"],
+      "tags": [
+        "internal",
+        "overlay",
+        "eac"
+      ],
       "download_url": null,
       "filename": "rc-internal-0.7.3.zip",
       "archive": "zip",
-      "launch": { "exe": "RCInternal.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "RCInternal.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "0.7.3", "date": "2026-11-29", "notes": ["Correctif menu sur les écrans 1440p"] }
+        {
+          "version": "0.7.3",
+          "date": "2026-11-29",
+          "notes": [
+            "Correctif menu sur les écrans 1440p"
+          ]
+        }
       ],
       "featured": false
     },
@@ -229,14 +532,32 @@
       "last_update": "2026-12-08",
       "size": 2800000,
       "author": "Beverly Hub",
-      "tags": ["triggerbot", "capture", "vanguard"],
+      "tags": [
+        "triggerbot",
+        "capture",
+        "vanguard"
+      ],
       "download_url": null,
       "filename": "valorant-trigger-0.6.3.zip",
       "archive": "zip",
-      "launch": { "exe": "ValorantTrigger.exe", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11 x64", "Résolution 1920x1080 ou personnalisée via config"],
+      "launch": {
+        "exe": "ValorantTrigger.exe",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Résolution 1920x1080 ou personnalisée via config"
+      ],
       "changelog": [
-        { "version": "0.6.3", "date": "2026-12-08", "notes": ["Réglage du délai en ms", "Calibration automatique des couleurs"] }
+        {
+          "version": "0.6.3",
+          "date": "2026-12-08",
+          "notes": [
+            "Réglage du délai en ms",
+            "Calibration automatique des couleurs"
+          ]
+        }
       ],
       "featured": false
     },
@@ -252,14 +573,37 @@
       "last_update": "2026-12-11",
       "size": 5900000,
       "author": "Beverly Hub",
-      "tags": ["external", "esp", "aimbot", "vac"],
+      "tags": [
+        "external",
+        "esp",
+        "aimbot",
+        "vac"
+      ],
       "download_url": null,
       "filename": "cs2-external-2.0.7.zip",
       "archive": "zip",
-      "launch": { "exe": "CS2External.exe", "args": ["--config", "config.json"], "elevated": false },
-      "requirements": ["Windows 10/11 x64", "VC++ Redistributable 2015-2022", "Counter-Strike 2 en mode fenêtré sans bordure"],
+      "launch": {
+        "exe": "CS2External.exe",
+        "args": [
+          "--config",
+          "config.json"
+        ],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "VC++ Redistributable 2015-2022",
+        "Counter-Strike 2 en mode fenêtré sans bordure"
+      ],
       "changelog": [
-        { "version": "2.0.7", "date": "2026-12-11", "notes": ["Offsets du 10/12", "Glow restauré"] }
+        {
+          "version": "2.0.7",
+          "date": "2026-12-11",
+          "notes": [
+            "Offsets du 10/12",
+            "Glow restauré"
+          ]
+        }
       ],
       "featured": true
     },
@@ -275,18 +619,34 @@
       "last_update": "2026-12-05",
       "size": 2100000,
       "author": "Beverly Hub",
-      "tags": ["radar", "external", "vac"],
+      "tags": [
+        "radar",
+        "external",
+        "vac"
+      ],
       "download_url": null,
       "filename": "cs2-radar-1.3.0.zip",
       "archive": "zip",
-      "launch": { "exe": "CS2Radar.exe", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11 x64", "Mode fenêtré sans bordure"],
+      "launch": {
+        "exe": "CS2Radar.exe",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Mode fenêtré sans bordure"
+      ],
       "changelog": [
-        { "version": "1.3.0", "date": "2026-12-05", "notes": ["Support des maps de la saison"] }
+        {
+          "version": "1.3.0",
+          "date": "2026-12-05",
+          "notes": [
+            "Support des maps de la saison"
+          ]
+        }
       ],
       "featured": false
     },
-
     {
       "id": "hwid-spoofer",
       "name": "HWID Spoofer",
@@ -299,15 +659,42 @@
       "last_update": "2026-12-20",
       "size": 9300000,
       "author": "Beverly Hub",
-      "tags": ["hwid", "spoofer", "ban-evasion", "eac"],
+      "tags": [
+        "hwid",
+        "spoofer",
+        "ban-evasion",
+        "eac"
+      ],
       "download_url": null,
       "filename": "hwid-spoofer-5.1.0.zip",
       "archive": "zip",
-      "launch": { "exe": "HwidSpoofer.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur", "Redémarrer après application"],
+      "launch": {
+        "exe": "HwidSpoofer.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur",
+        "Redémarrer après application"
+      ],
       "changelog": [
-        { "version": "5.1.0", "date": "2026-12-20", "notes": ["Ajout du spoof GPU", "Sauvegarde automatique avant modification"] },
-        { "version": "5.0.0", "date": "2026-12-01", "notes": ["Nouveau driver", "Interface refaite"] }
+        {
+          "version": "5.1.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Ajout du spoof GPU",
+            "Sauvegarde automatique avant modification"
+          ]
+        },
+        {
+          "version": "5.0.0",
+          "date": "2026-12-01",
+          "notes": [
+            "Nouveau driver",
+            "Interface refaite"
+          ]
+        }
       ],
       "featured": true
     },
@@ -323,14 +710,31 @@
       "last_update": "2026-12-06",
       "size": 640000,
       "author": "Beverly Hub",
-      "tags": ["disk", "serial", "spoof"],
+      "tags": [
+        "disk",
+        "serial",
+        "spoof"
+      ],
       "download_url": null,
       "filename": "disk-spoofer-1.4.2.zip",
       "archive": "zip",
-      "launch": { "exe": "DiskSpoofer.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "DiskSpoofer.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.4.2", "date": "2026-12-06", "notes": ["Support des disques NVMe"] }
+        {
+          "version": "1.4.2",
+          "date": "2026-12-06",
+          "notes": [
+            "Support des disques NVMe"
+          ]
+        }
       ],
       "featured": false
     },
@@ -346,14 +750,32 @@
       "last_update": "2026-12-03",
       "size": 1240000,
       "author": "Beverly Hub",
-      "tags": ["smbios", "uuid", "spoof"],
+      "tags": [
+        "smbios",
+        "uuid",
+        "spoof"
+      ],
       "download_url": null,
       "filename": "smbios-spoofer-1.9.0.zip",
       "archive": "zip",
-      "launch": { "exe": "SmbiosSpoofer.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "SmbiosSpoofer.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.9.0", "date": "2026-12-03", "notes": ["Génération d'UUID v4 valide", "Restauration des tables d'origine"] }
+        {
+          "version": "1.9.0",
+          "date": "2026-12-03",
+          "notes": [
+            "Génération d'UUID v4 valide",
+            "Restauration des tables d'origine"
+          ]
+        }
       ],
       "featured": false
     },
@@ -369,18 +791,34 @@
       "last_update": "2026-11-30",
       "size": 480000,
       "author": "Beverly Hub",
-      "tags": ["mac", "reseau", "spoof"],
+      "tags": [
+        "mac",
+        "reseau",
+        "spoof"
+      ],
       "download_url": null,
       "filename": "mac-spoofer-2.2.0.zip",
       "archive": "zip",
-      "launch": { "exe": "MacSpoofer.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "MacSpoofer.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "2.2.0", "date": "2026-11-30", "notes": ["Détection des adaptateurs USB"] }
+        {
+          "version": "2.2.0",
+          "date": "2026-11-30",
+          "notes": [
+            "Détection des adaptateurs USB"
+          ]
+        }
       ],
       "featured": false
     },
-
     {
       "id": "afk-macro",
       "name": "AFK Macro",
@@ -393,14 +831,31 @@
       "last_update": "2026-12-20",
       "size": 600,
       "author": "Beverly Hub",
-      "tags": ["demo", "macro", "script"],
+      "tags": [
+        "demo",
+        "macro",
+        "script"
+      ],
       "download_url": "bundled:demo/afk-macro.zip",
       "filename": "afk-macro.zip",
       "archive": "zip",
-      "launch": { "exe": "AFK-Macro.cmd", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11", "Paquet de démonstration intégré au hub"],
+      "launch": {
+        "exe": "AFK-Macro.cmd",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11",
+        "Paquet de démonstration intégré au hub"
+      ],
       "changelog": [
-        { "version": "1.0.0", "date": "2026-12-20", "notes": ["Version de démonstration"] }
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Version de démonstration"
+          ]
+        }
       ],
       "featured": true
     },
@@ -416,14 +871,31 @@
       "last_update": "2026-12-09",
       "size": 38000,
       "author": "Beverly Hub",
-      "tags": ["lua", "autofarm", "automation"],
+      "tags": [
+        "lua",
+        "autofarm",
+        "automation"
+      ],
       "download_url": null,
       "filename": "autofarm-lua-1.3.0.zip",
       "archive": "zip",
-      "launch": { "exe": null, "args": [], "elevated": false },
-      "requirements": ["Un exécuteur Luau compatible"],
+      "launch": {
+        "exe": null,
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Un exécuteur Luau compatible"
+      ],
       "changelog": [
-        { "version": "1.3.0", "date": "2026-12-09", "notes": ["Pauses aléatoires", "Priorités de ressources"] }
+        {
+          "version": "1.3.0",
+          "date": "2026-12-09",
+          "notes": [
+            "Pauses aléatoires",
+            "Priorités de ressources"
+          ]
+        }
       ],
       "featured": false
     },
@@ -439,14 +911,30 @@
       "last_update": "2026-12-13",
       "size": 52000,
       "author": "Beverly Hub",
-      "tags": ["lua", "aimbot", "esp"],
+      "tags": [
+        "lua",
+        "aimbot",
+        "esp"
+      ],
       "download_url": null,
       "filename": "aimbot-lua-2.0.1.zip",
       "archive": "zip",
-      "launch": { "exe": null, "args": [], "elevated": false },
-      "requirements": ["Un exécuteur Luau compatible"],
+      "launch": {
+        "exe": null,
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Un exécuteur Luau compatible"
+      ],
       "changelog": [
-        { "version": "2.0.1", "date": "2026-12-13", "notes": ["Menu de réglages déplaçable"] }
+        {
+          "version": "2.0.1",
+          "date": "2026-12-13",
+          "notes": [
+            "Menu de réglages déplaçable"
+          ]
+        }
       ],
       "featured": false
     },
@@ -462,18 +950,33 @@
       "last_update": "2026-11-24",
       "size": 12000,
       "author": "Beverly Hub",
-      "tags": ["macro", "clicker", "souris"],
+      "tags": [
+        "macro",
+        "clicker",
+        "souris"
+      ],
       "download_url": null,
       "filename": "autoclicker-script-1.1.0.zip",
       "archive": "zip",
-      "launch": { "exe": "AutoClicker.cmd", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11"],
+      "launch": {
+        "exe": "AutoClicker.cmd",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11"
+      ],
       "changelog": [
-        { "version": "1.1.0", "date": "2026-11-24", "notes": ["Touche d'activation configurable"] }
+        {
+          "version": "1.1.0",
+          "date": "2026-11-24",
+          "notes": [
+            "Touche d'activation configurable"
+          ]
+        }
       ],
       "featured": false
     },
-
     {
       "id": "hello-hub",
       "name": "Hello Hub",
@@ -486,14 +989,31 @@
       "last_update": "2026-12-20",
       "size": 655,
       "author": "Beverly Hub",
-      "tags": ["demo", "exemple", "cmd"],
+      "tags": [
+        "demo",
+        "exemple",
+        "cmd"
+      ],
       "download_url": "bundled:demo/hello-hub.zip",
       "filename": "hello-hub.zip",
       "archive": "zip",
-      "launch": { "exe": "HelloHub.cmd", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11", "Paquet de démonstration intégré au hub"],
+      "launch": {
+        "exe": "HelloHub.cmd",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11",
+        "Paquet de démonstration intégré au hub"
+      ],
       "changelog": [
-        { "version": "1.0.0", "date": "2026-12-20", "notes": ["Paquet de démonstration initial"] }
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Paquet de démonstration initial"
+          ]
+        }
       ],
       "featured": true
     },
@@ -509,14 +1029,31 @@
       "last_update": "2026-12-20",
       "size": 1182,
       "author": "Beverly Hub",
-      "tags": ["demo", "html", "exemple"],
+      "tags": [
+        "demo",
+        "html",
+        "exemple"
+      ],
       "download_url": "bundled:demo/notes-journal.zip",
       "filename": "notes-journal.zip",
       "archive": "zip",
-      "launch": { "exe": "Ouvrir-le-journal.cmd", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11", "Un navigateur par défaut"],
+      "launch": {
+        "exe": "Ouvrir-le-journal.cmd",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11",
+        "Un navigateur par défaut"
+      ],
       "changelog": [
-        { "version": "1.0.0", "date": "2026-12-20", "notes": ["Paquet de démonstration initial"] }
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Paquet de démonstration initial"
+          ]
+        }
       ],
       "featured": false
     },
@@ -532,14 +1069,32 @@
       "last_update": "2026-12-07",
       "size": 4100000,
       "author": "Beverly Hub",
-      "tags": ["optimisation", "fps", "windows"],
+      "tags": [
+        "optimisation",
+        "fps",
+        "windows"
+      ],
       "download_url": null,
       "filename": "fps-optimizer-3.0.2.zip",
       "archive": "zip",
-      "launch": { "exe": "FpsOptimizer.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "FpsOptimizer.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "3.0.2", "date": "2026-12-07", "notes": ["Profil compétitif ajouté", "Point de restauration automatique"] }
+        {
+          "version": "3.0.2",
+          "date": "2026-12-07",
+          "notes": [
+            "Profil compétitif ajouté",
+            "Point de restauration automatique"
+          ]
+        }
       ],
       "featured": false
     },
@@ -555,14 +1110,32 @@
       "last_update": "2026-11-22",
       "size": 1800000,
       "author": "Beverly Hub",
-      "tags": ["ram", "clean", "optimisation"],
+      "tags": [
+        "ram",
+        "clean",
+        "optimisation"
+      ],
       "download_url": null,
       "filename": "ram-cleaner-1.2.4.zip",
       "archive": "zip",
-      "launch": { "exe": "RamCleaner.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "RamCleaner.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.2.4", "date": "2026-11-22", "notes": ["Seuil automatique", "Widget compact"] }
+        {
+          "version": "1.2.4",
+          "date": "2026-11-22",
+          "notes": [
+            "Seuil automatique",
+            "Widget compact"
+          ]
+        }
       ],
       "featured": false
     },
@@ -578,14 +1151,31 @@
       "last_update": "2026-12-01",
       "size": 2600000,
       "author": "Beverly Hub",
-      "tags": ["ping", "reseau", "dns"],
+      "tags": [
+        "ping",
+        "reseau",
+        "dns"
+      ],
       "download_url": null,
       "filename": "ping-booster-1.2.0.zip",
       "archive": "zip",
-      "launch": { "exe": "PingBooster.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "PingBooster.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.2.0", "date": "2026-12-01", "notes": ["Test de ping multi-serveurs"] }
+        {
+          "version": "1.2.0",
+          "date": "2026-12-01",
+          "notes": [
+            "Test de ping multi-serveurs"
+          ]
+        }
       ],
       "featured": false
     },
@@ -601,18 +1191,33 @@
       "last_update": "2026-11-19",
       "size": 1100000,
       "author": "Beverly Hub",
-      "tags": ["dns", "reseau"],
+      "tags": [
+        "dns",
+        "reseau"
+      ],
       "download_url": null,
       "filename": "dns-switcher-2.0.3.zip",
       "archive": "zip",
-      "launch": { "exe": "DnsSwitcher.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "DnsSwitcher.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "2.0.3", "date": "2026-11-19", "notes": ["Profils personnalisés"] }
+        {
+          "version": "2.0.3",
+          "date": "2026-11-19",
+          "notes": [
+            "Profils personnalisés"
+          ]
+        }
       ],
       "featured": false
     },
-
     {
       "id": "process-dumper",
       "name": "Process Dumper",
@@ -625,14 +1230,31 @@
       "last_update": "2026-12-04",
       "size": 2200000,
       "author": "Beverly Hub",
-      "tags": ["dumper", "dump", "reverse"],
+      "tags": [
+        "dumper",
+        "dump",
+        "reverse"
+      ],
       "download_url": null,
       "filename": "process-dumper-1.0.6.zip",
       "archive": "zip",
-      "launch": { "exe": "ProcessDumper.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "ProcessDumper.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.0.6", "date": "2026-12-04", "notes": ["Correction du rebasage PE"] }
+        {
+          "version": "1.0.6",
+          "date": "2026-12-04",
+          "notes": [
+            "Correction du rebasage PE"
+          ]
+        }
       ],
       "featured": false
     },
@@ -648,14 +1270,31 @@
       "last_update": "2026-12-17",
       "size": 1400000,
       "author": "Beverly Hub",
-      "tags": ["offsets", "scanner", "reverse"],
+      "tags": [
+        "offsets",
+        "scanner",
+        "reverse"
+      ],
       "download_url": null,
       "filename": "offset-scanner-0.8.1.zip",
       "archive": "zip",
-      "launch": { "exe": "OffsetScanner.exe", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11 x64"],
+      "launch": {
+        "exe": "OffsetScanner.exe",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11 x64"
+      ],
       "changelog": [
-        { "version": "0.8.1", "date": "2026-12-17", "notes": ["Patterns Unreal Engine mis à jour", "Export JSON"] }
+        {
+          "version": "0.8.1",
+          "date": "2026-12-17",
+          "notes": [
+            "Patterns Unreal Engine mis à jour",
+            "Export JSON"
+          ]
+        }
       ],
       "featured": false
     },
@@ -671,14 +1310,30 @@
       "last_update": "2026-11-27",
       "size": 3600000,
       "author": "Beverly Hub",
-      "tags": ["pe", "reverse", "analyse"],
+      "tags": [
+        "pe",
+        "reverse",
+        "analyse"
+      ],
       "download_url": null,
       "filename": "pe-inspector-1.4.0.zip",
       "archive": "zip",
-      "launch": { "exe": "PeInspector.exe", "args": [], "elevated": false },
-      "requirements": ["Windows 10/11 x64"],
+      "launch": {
+        "exe": "PeInspector.exe",
+        "args": [],
+        "elevated": false
+      },
+      "requirements": [
+        "Windows 10/11 x64"
+      ],
       "changelog": [
-        { "version": "1.4.0", "date": "2026-11-27", "notes": ["Diff entre deux binaires"] }
+        {
+          "version": "1.4.0",
+          "date": "2026-11-27",
+          "notes": [
+            "Diff entre deux binaires"
+          ]
+        }
       ],
       "featured": false
     },
@@ -694,14 +1349,34 @@
       "last_update": "2026-12-15",
       "size": 980000,
       "author": "Beverly Hub",
-      "tags": ["mapper", "kernel", "byovd", "driver"],
+      "tags": [
+        "mapper",
+        "kernel",
+        "byovd",
+        "driver"
+      ],
       "download_url": null,
       "filename": "manual-mapper-2.3.0.zip",
       "archive": "zip",
-      "launch": { "exe": "Mapper.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Secure Boot désactivé", "Lancer en administrateur"],
+      "launch": {
+        "exe": "Mapper.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Secure Boot désactivé",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "2.3.0", "date": "2026-12-15", "notes": ["Nouvel ordre de chargement des imports", "Support des drivers aux relocations retirées"] }
+        {
+          "version": "2.3.0",
+          "date": "2026-12-15",
+          "notes": [
+            "Nouvel ordre de chargement des imports",
+            "Support des drivers aux relocations retirées"
+          ]
+        }
       ],
       "featured": true
     },
@@ -717,16 +1392,77 @@
       "last_update": "2026-11-30",
       "size": 420000,
       "author": "Beverly Hub",
-      "tags": ["injector", "dll", "manual-map"],
+      "tags": [
+        "injector",
+        "dll",
+        "manual-map"
+      ],
       "download_url": null,
       "filename": "dll-injector-1.2.1.zip",
       "archive": "zip",
-      "launch": { "exe": "Injector.exe", "args": [], "elevated": true },
-      "requirements": ["Windows 10/11 x64", "Lancer en administrateur"],
+      "launch": {
+        "exe": "Injector.exe",
+        "args": [],
+        "elevated": true
+      },
+      "requirements": [
+        "Windows 10/11 x64",
+        "Lancer en administrateur"
+      ],
       "changelog": [
-        { "version": "1.2.1", "date": "2026-11-30", "notes": ["Mode manual map sans CRT", "Correction du nettoyage des handles"] }
+        {
+          "version": "1.2.1",
+          "date": "2026-11-30",
+          "notes": [
+            "Mode manual map sans CRT",
+            "Correction du nettoyage des handles"
+          ]
+        }
       ],
       "featured": false
+    },
+    {
+      "id": "test-dashboard",
+      "download_count": 0,
+      "last_update": "2026-12-25",
+      "name": "Test Dashboard",
+      "category": "tools",
+      "collection": "reverse",
+      "tagline": "Outil de test créé par le déploiement.",
+      "description": "Outil temporaire permettant de valider la création, l'upload GitHub Releases, la modification et la suppression.",
+      "version": "1.0.0",
+      "author": "Theworldhub",
+      "icon": "package",
+      "icon_url": null,
+      "banner_url": null,
+      "screenshots": [],
+      "tags": [
+        "test",
+        "dashboard"
+      ],
+      "requirements": [
+        "Windows 10/11"
+      ],
+      "featured": false,
+      "launch": {
+        "exe": "hello.txt",
+        "args": [],
+        "elevated": false
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "notes": [
+            "Version de test initiale"
+          ]
+        }
+      ],
+      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/test-dashboard-1.0.0.zip",
+      "filename": "test-dashboard-1.0.0.zip",
+      "archive": "zip",
+      "size": 142,
+      "sha256": "fbb7099768432506c5b05dec302408a2f961d305ba499f74491298715d7274a8"
     }
   ]
 }
