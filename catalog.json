@@ -1428,7 +1428,7 @@
       "name": "Test Dashboard",
       "category": "tools",
       "collection": "reverse",
-      "tagline": "Outil de test créé par le déploiement.",
+      "tagline": "Tagline modifiée lors du test E2E.",
       "description": "Outil temporaire permettant de valider la création, l'upload GitHub Releases, la modification et la suppression.",
       "version": "1.0.0",
       "author": "Theworldhub",
