@@ -169,5 +169,39 @@
       "order": 3
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "zz-test-ui",
+      "download_count": 0,
+      "last_update": "2026-12-26",
+      "name": "ZZ Test UI",
+      "category": "games",
+      "collection": null,
+      "description": "Un outil de test créé depuis le navigateur pour vérifier le glisser-déposer.",
+      "tagline": "Un outil de test créé depuis le navigateur pour vérifier le glisser-déposer.",
+      "version": "1.0.0",
+      "author": "Theworldhub",
+      "icon": "package",
+      "icon_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/logo-c414cd0e204d-9f2a3b.png",
+      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/banner-c414cd0e204d-19ccdc.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/screen-c414cd0e204d-002d6f.png",
+        "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/screen-c414cd0e204d-20529c.png"
+      ],
+      "tags": [],
+      "requirements": [],
+      "featured": false,
+      "launch": {
+        "exe": "ZZ-Test-UI.bat",
+        "args": [],
+        "elevated": false
+      },
+      "changelog": [],
+      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/zz-test-ui-1.0.0.zip",
+      "filename": "zz-test-ui-1.0.0.zip",
+      "archive": "zip",
+      "size": 139,
+      "sha256": "bc1e116ee4e47becf7a14fb2271f05fdff761751e3cd8473f267cb9193c8b253"
+    }
+  ]
 }
