@@ -169,39 +169,5 @@
       "order": 3
     }
   ],
-  "items": [
-    {
-      "id": "zz-test-ui",
-      "download_count": 0,
-      "last_update": "2026-12-26",
-      "name": "ZZ Test UI",
-      "category": "games",
-      "collection": null,
-      "description": "Description mise à jour depuis le navigateur pour le test.",
-      "tagline": "Description mise à jour depuis le navigateur pour le test.",
-      "version": "1.1.0",
-      "author": "Theworldhub",
-      "icon": "package",
-      "icon_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/logo-c414cd0e204d-5675b1.png",
-      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/banner-c414cd0e204d-0b4b6c.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/screen-c414cd0e204d-544ee0.png",
-        "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-ui/screen-c414cd0e204d-3d3654.png"
-      ],
-      "tags": [],
-      "requirements": [],
-      "featured": false,
-      "launch": {
-        "exe": "ZZ-Test-UI.bat",
-        "args": [],
-        "elevated": false
-      },
-      "changelog": [],
-      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/zz-test-ui-1.0.0.zip",
-      "filename": "zz-test-ui-1.0.0.zip",
-      "archive": "zip",
-      "size": 139,
-      "sha256": "e122efd8b341dab70c668ccca2915ff86356337680fd26d87706562e87c80b67"
-    }
-  ]
+  "items": []
 }
