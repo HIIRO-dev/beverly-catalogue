@@ -169,5 +169,36 @@
       "order": 3
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "spotify",
+      "download_count": 0,
+      "last_update": "2026-12-26",
+      "name": "Spotify",
+      "category": "tools",
+      "collection": null,
+      "description": "Ecoutez sans interruption sur PC\r\nFini les coupures publicitaires au milieu de votre playlist.\r\n\r\nSpotClean est un utilitaire léger et open-source conçu pour Spotify Desktop (Windows / macOS / Linux). Il fonctionne discrètement en arrière-plan pour bloquer ou couper automatiquement les publicités audio, les bannières et les pop-ups promotionnels, vous offrant une expérience d'écoute fluide et ininterrompue.\r\n\r\n✨ Fonctionnalités clés\r\nBlocage intelligent : Détecte et supprime les annonces audio et visuelles sans interrompre la lecture de vos morceaux.\r\n\r\nUltra-léger : Faible consommation de RAM et de CPU — vous ne remarquerez même pas qu'il tourne.\r\n\r\nInstallation en un clic : Configuration simple et rapide, sans avoir à modifier vos fichiers système à la main.\r\n\r\nRespectueux de la vie privée : Aucune collecte de données, aucune télémétrie, tout se passe localement sur votre machine.\r\n\r\nMises à jour continues : Maintenu régulièrement pour rester compatible avec les dernières versions de Spotify Desktop.",
+      "tagline": "Ecoutez sans interruption sur PC Fini les coupures publicitaires au milieu de votre playlist.",
+      "version": "1.0.0",
+      "author": "Pazuzu",
+      "icon": "package",
+      "icon_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/spotify/logo-1c050640cb58-ce883c.webp",
+      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/spotify/banner-1c050640cb58-b27da7.webp",
+      "screenshots": [],
+      "tags": [],
+      "requirements": [],
+      "featured": false,
+      "launch": {
+        "exe": "Spotify.bat",
+        "args": [],
+        "elevated": false
+      },
+      "changelog": [],
+      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/spotify-1.0.0.zip",
+      "filename": "spotify-1.0.0.zip",
+      "archive": "zip",
+      "size": 335,
+      "sha256": "72e19e4c2b7405320bf70b1a2a891536d27a80041acdf8144a2f911f538f30b5"
+    }
+  ]
 }
