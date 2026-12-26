@@ -169,5 +169,39 @@
       "order": 3
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "zz-test-outil",
+      "download_count": 0,
+      "last_update": "2026-12-26",
+      "name": "ZZ Test Outil",
+      "category": "tools",
+      "collection": null,
+      "description": "Un outil de test pour vérifier le formulaire simplifié. Seconde phrase ignorée.",
+      "tagline": "Un outil de test pour vérifier le formulaire simplifié.",
+      "version": "1.0.0",
+      "author": "Theworldhub",
+      "icon": "package",
+      "icon_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-outil/logo-c414cd0e204d-921bea.png",
+      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-outil/banner-c414cd0e204d-b5639a.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-outil/screen-c414cd0e204d-9ed203.png",
+        "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/zz-test-outil/screen-c414cd0e204d-a988d3.png"
+      ],
+      "tags": [],
+      "requirements": [],
+      "featured": false,
+      "launch": {
+        "exe": "Tool.exe",
+        "args": [],
+        "elevated": false
+      },
+      "changelog": [],
+      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/zz-test-outil-1.0.0.zip",
+      "filename": "zz-test-outil-1.0.0.zip",
+      "archive": "zip",
+      "size": 321,
+      "sha256": "927e3331ee219eaa22528b0fe522089b58c5af4a7621d82a9e998d5b79a844d1"
+    }
+  ]
 }
