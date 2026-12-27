@@ -1,182 +1,218 @@
 {
-    "schema":  1,
-    "name":  "Beverly Hub Catalog",
-    "updated_at":  "2026-12-26",
-    "categories":  [
-                       {
-                           "id":  "games",
-                           "name":  "Jeux",
-                           "icon":  "gamepad-2",
-                           "description":  "Cheats, ESP, aimbots et outils par jeu.",
-                           "order":  1
-                       },
-                       {
-                           "id":  "spoofers",
-                           "name":  "Spoofers",
-                           "icon":  "fingerprint",
-                           "description":  "Spoofers HWID et outils anti-ban.",
-                           "order":  2
-                       },
-                       {
-                           "id":  "scripts",
-                           "name":  "Scripts",
-                           "icon":  "file-code-2",
-                           "description":  "Scripts Lua, macros et automatisations.",
-                           "order":  3
-                       },
-                       {
-                           "id":  "apps",
-                           "name":  "Applications",
-                           "icon":  "app-window",
-                           "description":  "Utilitaires et programmes Windows.",
-                           "order":  4
-                       },
-                       {
-                           "id":  "tools",
-                           "name":  "Outils",
-                           "icon":  "wrench",
-                           "description":  "Dumpers, injecteurs et outils de reverse.",
-                           "order":  6
-                       },
-                       {
-                           "id":  "extensions",
-                           "name":  "Extensions",
-                           "icon":  "puzzle",
-                           "description":  "Extensions pour navigateurs, outils et logiciels.",
-                           "order":  5
-                       }
-                   ],
-    "collections":  [
-                        {
-                            "id":  "fortnite",
-                            "category":  "games",
-                            "name":  "Fortnite",
-                            "icon":  "crosshair",
-                            "description":  "Cheats externes, internes et suite noyau pour Fortnite (EAC).",
-                            "order":  1
-                        },
-                        {
-                            "id":  "roblox",
-                            "category":  "games",
-                            "name":  "Roblox",
-                            "icon":  "boxes",
-                            "description":  "Externals, exécuteurs et dumpers pour Roblox (Hyperion / Byfron).",
-                            "order":  2
-                        },
-                        {
-                            "id":  "rogue-company",
-                            "category":  "games",
-                            "name":  "Rogue Company",
-                            "icon":  "target",
-                            "description":  "Outils pour Rogue Company (Unreal Engine + EAC).",
-                            "order":  3
-                        },
-                        {
-                            "id":  "valorant",
-                            "category":  "games",
-                            "name":  "Valorant",
-                            "icon":  "mouse-pointer-click",
-                            "description":  "Outils pour Valorant (Vanguard).",
-                            "order":  4
-                        },
-                        {
-                            "id":  "cs2",
-                            "category":  "games",
-                            "name":  "Counter-Strike 2",
-                            "icon":  "crosshair",
-                            "description":  "Cheats externes pour CS2 (VAC).",
-                            "order":  5
-                        },
-                        {
-                            "id":  "spoofer-hwid",
-                            "category":  "spoofers",
-                            "name":  "Spoofers HWID",
-                            "icon":  "fingerprint",
-                            "description":  "Changement des identifiants matériels : disque, SMBIOS, MAC, MachineGuid.",
-                            "order":  1
-                        },
-                        {
-                            "id":  "spoofer-reseau",
-                            "category":  "spoofers",
-                            "name":  "Spoofers réseau",
-                            "icon":  "network",
-                            "description":  "Adresses MAC et identifiants réseau.",
-                            "order":  2
-                        },
-                        {
-                            "id":  "demo-scripts",
-                            "category":  "scripts",
-                            "name":  "Démo intégrée",
-                            "icon":  "sparkles",
-                            "description":  "Scripts de démonstration téléchargeables et lançables immédiatement.",
-                            "order":  1
-                        },
-                        {
-                            "id":  "lua-scripts",
-                            "category":  "scripts",
-                            "name":  "Scripts Lua",
-                            "icon":  "file-code-2",
-                            "description":  "Automatisations et scripts Lua pour exécuteurs.",
-                            "order":  2
-                        },
-                        {
-                            "id":  "macros",
-                            "category":  "scripts",
-                            "name":  "Macros",
-                            "icon":  "mouse",
-                            "description":  "Macros clavier / souris et auto-clickers.",
-                            "order":  3
-                        },
-                        {
-                            "id":  "demo-apps",
-                            "category":  "apps",
-                            "name":  "Démo intégrée",
-                            "icon":  "sparkles",
-                            "description":  "Paquets de démonstration pour tester téléchargement, installation et lancement.",
-                            "order":  1
-                        },
-                        {
-                            "id":  "optimisation",
-                            "category":  "apps",
-                            "name":  "Optimisation",
-                            "icon":  "gauge",
-                            "description":  "Booster les performances et nettoyer la machine.",
-                            "order":  2
-                        },
-                        {
-                            "id":  "reseau",
-                            "category":  "apps",
-                            "name":  "Réseau",
-                            "icon":  "globe",
-                            "description":  "Latence, DNS et connexion.",
-                            "order":  3
-                        },
-                        {
-                            "id":  "dumpers",
-                            "category":  "tools",
-                            "name":  "Dumpers",
-                            "icon":  "file-search",
-                            "description":  "Extraction d\u0027offsets et de structures.",
-                            "order":  1
-                        },
-                        {
-                            "id":  "reverse",
-                            "category":  "tools",
-                            "name":  "Reverse \u0026 debug",
-                            "icon":  "bug",
-                            "description":  "Analyse de binaires et débogage.",
-                            "order":  2
-                        },
-                        {
-                            "id":  "injecteurs",
-                            "category":  "tools",
-                            "name":  "Injecteurs \u0026 mappers",
-                            "icon":  "syringe",
-                            "description":  "Injection, mappers manuels et chargement noyau.",
-                            "order":  3
-                        }
-                    ],
-    "items":  [
-
-              ]
+  "schema": 1,
+  "name": "Beverly Hub Catalog",
+  "updated_at": "2026-12-27",
+  "categories": [
+    {
+      "id": "games",
+      "name": "Jeux",
+      "icon": "gamepad-2",
+      "description": "Cheats, ESP, aimbots et outils par jeu.",
+      "order": 1
+    },
+    {
+      "id": "spoofers",
+      "name": "Spoofers",
+      "icon": "fingerprint",
+      "description": "Spoofers HWID et outils anti-ban.",
+      "order": 2
+    },
+    {
+      "id": "scripts",
+      "name": "Scripts",
+      "icon": "file-code-2",
+      "description": "Scripts Lua, macros et automatisations.",
+      "order": 3
+    },
+    {
+      "id": "apps",
+      "name": "Applications",
+      "icon": "app-window",
+      "description": "Utilitaires et programmes Windows.",
+      "order": 4
+    },
+    {
+      "id": "tools",
+      "name": "Outils",
+      "icon": "wrench",
+      "description": "Dumpers, injecteurs et outils de reverse.",
+      "order": 6
+    },
+    {
+      "id": "extensions",
+      "name": "Extensions",
+      "icon": "puzzle",
+      "description": "Extensions pour navigateurs, outils et logiciels.",
+      "order": 5
+    }
+  ],
+  "collections": [
+    {
+      "id": "fortnite",
+      "category": "games",
+      "name": "Fortnite",
+      "icon": "crosshair",
+      "description": "Cheats externes, internes et suite noyau pour Fortnite (EAC).",
+      "order": 1
+    },
+    {
+      "id": "roblox",
+      "category": "games",
+      "name": "Roblox",
+      "icon": "boxes",
+      "description": "Externals, exécuteurs et dumpers pour Roblox (Hyperion / Byfron).",
+      "order": 2
+    },
+    {
+      "id": "rogue-company",
+      "category": "games",
+      "name": "Rogue Company",
+      "icon": "target",
+      "description": "Outils pour Rogue Company (Unreal Engine + EAC).",
+      "order": 3
+    },
+    {
+      "id": "valorant",
+      "category": "games",
+      "name": "Valorant",
+      "icon": "mouse-pointer-click",
+      "description": "Outils pour Valorant (Vanguard).",
+      "order": 4
+    },
+    {
+      "id": "cs2",
+      "category": "games",
+      "name": "Counter-Strike 2",
+      "icon": "crosshair",
+      "description": "Cheats externes pour CS2 (VAC).",
+      "order": 5
+    },
+    {
+      "id": "spoofer-hwid",
+      "category": "spoofers",
+      "name": "Spoofers HWID",
+      "icon": "fingerprint",
+      "description": "Changement des identifiants matériels : disque, SMBIOS, MAC, MachineGuid.",
+      "order": 1
+    },
+    {
+      "id": "spoofer-reseau",
+      "category": "spoofers",
+      "name": "Spoofers réseau",
+      "icon": "network",
+      "description": "Adresses MAC et identifiants réseau.",
+      "order": 2
+    },
+    {
+      "id": "demo-scripts",
+      "category": "scripts",
+      "name": "Démo intégrée",
+      "icon": "sparkles",
+      "description": "Scripts de démonstration téléchargeables et lançables immédiatement.",
+      "order": 1
+    },
+    {
+      "id": "lua-scripts",
+      "category": "scripts",
+      "name": "Scripts Lua",
+      "icon": "file-code-2",
+      "description": "Automatisations et scripts Lua pour exécuteurs.",
+      "order": 2
+    },
+    {
+      "id": "macros",
+      "category": "scripts",
+      "name": "Macros",
+      "icon": "mouse",
+      "description": "Macros clavier / souris et auto-clickers.",
+      "order": 3
+    },
+    {
+      "id": "demo-apps",
+      "category": "apps",
+      "name": "Démo intégrée",
+      "icon": "sparkles",
+      "description": "Paquets de démonstration pour tester téléchargement, installation et lancement.",
+      "order": 1
+    },
+    {
+      "id": "optimisation",
+      "category": "apps",
+      "name": "Optimisation",
+      "icon": "gauge",
+      "description": "Booster les performances et nettoyer la machine.",
+      "order": 2
+    },
+    {
+      "id": "reseau",
+      "category": "apps",
+      "name": "Réseau",
+      "icon": "globe",
+      "description": "Latence, DNS et connexion.",
+      "order": 3
+    },
+    {
+      "id": "dumpers",
+      "category": "tools",
+      "name": "Dumpers",
+      "icon": "file-search",
+      "description": "Extraction d'offsets et de structures.",
+      "order": 1
+    },
+    {
+      "id": "reverse",
+      "category": "tools",
+      "name": "Reverse & debug",
+      "icon": "bug",
+      "description": "Analyse de binaires et débogage.",
+      "order": 2
+    },
+    {
+      "id": "injecteurs",
+      "category": "tools",
+      "name": "Injecteurs & mappers",
+      "icon": "syringe",
+      "description": "Injection, mappers manuels et chargement noyau.",
+      "order": 3
+    }
+  ],
+  "items": [
+    {
+      "id": "beverly-run-external",
+      "download_count": 0,
+      "last_update": "2026-12-27",
+      "name": "Beverly Run External",
+      "category": "games",
+      "collection": null,
+      "description": "Beverly Run External et un cheat Rob Run",
+      "tagline": "Beverly Run External et un cheat Rob Run",
+      "version": "1.0.0",
+      "author": "Theworldhub",
+      "icon": "package",
+      "icon_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/beverly-run-external/logo-bdef48ee02e3-8c3277.webp",
+      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/beverly-run-external/banner-9941b789150f-488273.jpg",
+      "screenshots": [],
+      "tags": [
+        "Rob Run",
+        "Cheat",
+        "External"
+      ],
+      "requirements": [
+        "Windows 10/11, désactiver le secure-boot"
+      ],
+      "featured": false,
+      "launch": {
+        "exe": "Beverly Run External.exe",
+        "args": [],
+        "elevated": true,
+        "silent": false
+      },
+      "changelog": [],
+      "download_url": "https://github.com/HIIRO-dev/beverly-catalogue/releases/download/outils/beverly-run-external-1.0.0.zip",
+      "filename": "beverly-run-external-1.0.0.zip",
+      "archive": "zip",
+      "size": 898285,
+      "sha256": "3ca1bd0c0646bd1ad132ed9c9168c907ddd6ac56f9057bcdf92c30f52b3077fd"
+    }
+  ]
 }
