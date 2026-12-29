@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Beverly Hub Catalog",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "categories": [
     {
       "id": "games",
@@ -180,17 +180,17 @@
     {
       "id": "beverly-run-external",
       "download_count": 2,
-      "last_update": "2026-12-27",
-      "name": "Beverly Run External",
+      "last_update": "2026-12-29",
+      "name": "ROB RUN External",
       "category": "games",
       "collection": null,
       "description": "Beverly Run External et un cheat Rob Run",
       "tagline": "Beverly Run External et un cheat Rob Run",
       "version": "1.0.0",
-      "author": "Theworldhub",
+      "author": "exotique13",
       "icon": "package",
       "icon_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/beverly-run-external/logo-bdef48ee02e3-8c3277.webp",
-      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/beverly-run-external/banner-9941b789150f-488273.jpg",
+      "banner_url": "https://raw.githubusercontent.com/HIIRO-dev/beverly-catalogue/main/assets/beverly-run-external/banner-6c082f2eae5e-130a8f.jpg",
       "screenshots": [],
       "tags": [
         "Rob Run",
